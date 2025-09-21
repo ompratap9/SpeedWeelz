@@ -1,5 +1,3 @@
-﻿# SpeedWeelz
-
 # 🚘 SpeedWeelz – Vehicle Rental WebApp  
 
 SpeedWeelz is a **full-stack vehicle rental management system** built using **HTML, CSS, JavaScript, PHP, and MySQL**.  
@@ -112,4 +110,5 @@ This project is for **educational purposes**.
 Feel free to use, improve, and share 🚀.  
 
 ---
+
 
